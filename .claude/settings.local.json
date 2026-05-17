@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mktemp *)",
+      "PowerShell(Rename-Item *)",
+      "PowerShell(python --version; node --version; docker --version; git --version 2>$null)",
+      "PowerShell(wsl --status 2>$null; wsl -l -v 2>$null)",
+      "Bash(git --version)",
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "Bash(docker-compose --version)",
+      "PowerShell(code *)",
+      "Bash(code *)"
+    ]
+  }
+}
